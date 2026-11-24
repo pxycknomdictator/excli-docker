@@ -128,7 +128,7 @@ export const envConfigs = {
     },
     mariadb: {
         baseEnv: {
-            DATABASE_URL: `mysql://user:password123@localhost:3306/${databaseName}`,
+            DATABASE_URL: `mariadb://user:password123@localhost:3306/${databaseName}`,
         },
         dockerEnv: {
             MARIADB_VERSION: "11.4.5",
